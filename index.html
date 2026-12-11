@@ -41,62 +41,23 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero">
-      <div class="sun" aria-hidden="true"></div>
+      <img class="hero-bg" src="/images/hero-bg-md.webp"
+        srcset="/images/hero-bg-sm.webp 760w, /images/hero-bg-md.webp 1200w, /images/hero-bg.webp 1920w"
+        sizes="100vw" width="1920" height="1004" fetchpriority="high" decoding="async"
+        alt="" />
+      <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-copy reveal">
         <p class="eyebrow">A cozy kintsugi game</p>
         <h1>The <em>Gentle</em> Hours</h1>
-        <p class="lede">A treasured object shatters on your bench. Gather every piece, fit them back together and
-          fill the cracks with gold. Or simply brush away years of dust, in quiet temples where time slows down.</p>
+        <p class="lede">A treasured object shatters on your bench. Gather every piece and mend it with gold,
+          or simply brush away years of dust, in quiet temples where time slows down.</p>
         <div class="cta-row">
           <!-- TODO: replace with your Steam / itch.io page -->
-          <a class="btn" href="#wishlist">Wishlist now</a>
-          <a class="btn btn-ghost" href="#trailer">Watch the demo</a>
+          <a class="btn btn-gold" href="#wishlist">Wishlist now</a>
+          <a class="btn btn-light" href="#trailer">Watch the demo</a>
         </div>
       </div>
-
-      <figure class="hero-art reveal" aria-label="Illustration of a teacup mended with gold seams">
-        <svg viewBox="0 0 400 360" class="cup" role="img" aria-hidden="true">
-          <defs>
-            <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
-              <stop offset="0" stop-color="#f7d58b"/>
-              <stop offset=".5" stop-color="#d9982f"/>
-              <stop offset="1" stop-color="#f3c66b"/>
-            </linearGradient>
-            <linearGradient id="glaze" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0" stop-color="#9fb7a6"/>
-              <stop offset="1" stop-color="#6f8f7f"/>
-            </linearGradient>
-          </defs>
-          <!-- steam -->
-          <g class="steam" fill="none" stroke="#c9a77c" stroke-width="4" stroke-linecap="round" opacity=".55">
-            <path d="M170 70 q-14 -20 0 -40 q14 -20 0 -40"/>
-            <path d="M205 80 q-14 -20 0 -40 q14 -20 0 -40"/>
-            <path d="M240 70 q-14 -20 0 -40 q14 -20 0 -40"/>
-          </g>
-          <!-- saucer -->
-          <ellipse cx="200" cy="300" rx="170" ry="34" fill="#efe1c8"/>
-          <ellipse cx="200" cy="294" rx="150" ry="26" fill="#f8efdf"/>
-          <!-- handle -->
-          <path d="M300 150 q70 0 60 60 q-8 46 -80 50" fill="none" stroke="url(#glaze)" stroke-width="22" stroke-linecap="round"/>
-          <!-- body -->
-          <path d="M80 120 h240 q0 150 -120 170 q-120 -20 -120 -170z" fill="url(#glaze)"/>
-          <ellipse cx="200" cy="120" rx="120" ry="22" fill="#5d7c6d"/>
-          <ellipse cx="200" cy="124" rx="108" ry="16" fill="#8b5e3c"/>
-          <!-- pattern -->
-          <g fill="#f8efdf" opacity=".8">
-            <circle cx="130" cy="180" r="5"/><circle cx="170" cy="200" r="5"/><circle cx="215" cy="205" r="5"/>
-            <circle cx="260" cy="190" r="5"/><circle cx="150" cy="230" r="4"/><circle cx="245" cy="235" r="4"/>
-          </g>
-          <!-- kintsugi seams -->
-          <g class="seams" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-            <path pathLength="1" d="M150 122 L162 160 L148 196 L176 232 L170 270"/>
-            <path pathLength="1" d="M162 160 L205 172 L238 150 L262 124"/>
-            <path pathLength="1" d="M205 172 L218 218 L258 246"/>
-            <path pathLength="1" d="M320 175 L338 205"/>
-          </g>
-        </svg>
-        <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      </figure>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span></span></a>
     </section>
 
     <!-- ABOUT -->
