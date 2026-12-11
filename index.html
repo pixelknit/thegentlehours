@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Gentle Hours — a cozy game about mending broken things</title>
+  <meta name="description" content="The Gentle Hours is a cozy 3D game inspired by kintsugi: mend shattered objects with gold, or gently clean them, in peaceful Japanese temples and valleys." />
+  <meta name="theme-color" content="#f6ecdc" />
+
+  <!-- Social sharing -->
+  <meta property="og:title" content="The Gentle Hours" />
+  <meta property="og:description" content="A cozy kintsugi game about mending broken things with gold." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="The Gentle Hours, home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9" fill="#e9a84a"/><path d="M16 7 L14 13 L18 17 L15 25" stroke="#fff6e3" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+      <span>The Gentle Hours</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#trailer">Demo</a>
+      <a href="#features">How it plays</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#roadmap">Roadmap</a>
+      <a class="btn btn-small" href="#wishlist">Wishlist</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow">A cozy kintsugi game</p>
+        <h1>The <em>Gentle</em> Hours</h1>
+        <p class="lede">A treasured object shatters on your bench. Gather every piece, fit them back together and
+          fill the cracks with gold. Or simply brush away years of dust, in quiet temples where time slows down.</p>
+        <div class="cta-row">
+          <!-- TODO: replace with your Steam / itch.io page -->
+          <a class="btn" href="#wishlist">Wishlist now</a>
+          <a class="btn btn-ghost" href="#trailer">Watch the demo</a>
+        </div>
+      </div>
+
+      <figure class="hero-art reveal" aria-label="Illustration of a teacup mended with gold seams">
+        <svg viewBox="0 0 400 360" class="cup" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#f7d58b"/>
+              <stop offset=".5" stop-color="#d9982f"/>
+              <stop offset="1" stop-color="#f3c66b"/>
+            </linearGradient>
+            <linearGradient id="glaze" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#9fb7a6"/>
+              <stop offset="1" stop-color="#6f8f7f"/>
+            </linearGradient>
+          </defs>
+          <!-- steam -->
+          <g class="steam" fill="none" stroke="#c9a77c" stroke-width="4" stroke-linecap="round" opacity=".55">
+            <path d="M170 70 q-14 -20 0 -40 q14 -20 0 -40"/>
+            <path d="M205 80 q-14 -20 0 -40 q14 -20 0 -40"/>
+            <path d="M240 70 q-14 -20 0 -40 q14 -20 0 -40"/>
+          </g>
+          <!-- saucer -->
+          <ellipse cx="200" cy="300" rx="170" ry="34" fill="#efe1c8"/>
+          <ellipse cx="200" cy="294" rx="150" ry="26" fill="#f8efdf"/>
+          <!-- handle -->
+          <path d="M300 150 q70 0 60 60 q-8 46 -80 50" fill="none" stroke="url(#glaze)" stroke-width="22" stroke-linecap="round"/>
+          <!-- body -->
+          <path d="M80 120 h240 q0 150 -120 170 q-120 -20 -120 -170z" fill="url(#glaze)"/>
+          <ellipse cx="200" cy="120" rx="120" ry="22" fill="#5d7c6d"/>
+          <ellipse cx="200" cy="124" rx="108" ry="16" fill="#8b5e3c"/>
+          <!-- pattern -->
+          <g fill="#f8efdf" opacity=".8">
+            <circle cx="130" cy="180" r="5"/><circle cx="170" cy="200" r="5"/><circle cx="215" cy="205" r="5"/>
+            <circle cx="260" cy="190" r="5"/><circle cx="150" cy="230" r="4"/><circle cx="245" cy="235" r="4"/>
+          </g>
+          <!-- kintsugi seams -->
+          <g class="seams" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+            <path pathLength="1" d="M150 122 L162 160 L148 196 L176 232 L170 270"/>
+            <path pathLength="1" d="M162 160 L205 172 L238 150 L262 124"/>
+            <path pathLength="1" d="M205 172 L218 218 L258 246"/>
+            <path pathLength="1" d="M320 175 L338 205"/>
+          </g>
+        </svg>
+        <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </figure>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="wrap narrow reveal">
+        <p class="eyebrow">About the game</p>
+        <h2>Broken things, made whole.</h2>
+        <p>
+          <strong>The Gentle Hours</strong> is a calm 3D game inspired by <em>kintsugi</em>, the Japanese art of
+          repairing broken pottery with gold. A treasured object sits on a wooden bench in front of you. Then it
+          shatters. Every piece is gathered back onto the bench, and it's up to you to fit them together again, seam by golden seam.
+        </p>
+        <p>
+          Or just take a brush to it. Clean away years of dirt and watch the painted patterns come back to life.
+          All of it happens in peaceful Japanese settings: a temple on a mountaintop, an evening temple glowing
+          with lanterns, and a misty, mystical valley.
+        </p>
+        <ul class="stats" aria-label="In the game today">
+          <li><b>5</b><span>objects to restore</span></li>
+          <li><b>3</b><span>difficulty levels each</span></li>
+          <li><b>3</b><span>places to unwind</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DEMO VIDEO -->
+    <section class="trailer" id="trailer">
+      <div class="wrap narrow reveal">
+        <p class="eyebrow">Gameplay demo</p>
+        <h2>Take a quiet moment</h2>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/_eiDVzFtUE8?rel=0" title="The Gentle Hours gameplay demo"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT PLAYS -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">How it plays</p>
+          <h2>Two ways to care for each object</h2>
+        </div>
+
+        <div class="modes">
+          <article class="card mode reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M8 30 L20 18 L26 24 L14 36z" fill="#9fb7a6"/><path d="M24 16 L32 8 L40 16 L32 24z" fill="#9fb7a6"/><path d="M20 18 L24 16 M26 24 L32 24" stroke="#d9982f" stroke-width="3" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Mend</h3>
+            <p>Watch the object break apart, then pick up the pieces one by one. Drag a shard close to its match,
+              turn it until the edges line up, and seal the join with gold.</p>
+            <ul class="ticks">
+              <li>Every piece lands safely on the bench, so nothing gets lost</li>
+              <li>A timer for each difficulty keeps your best time, if you like a gentle challenge</li>
+              <li>Stuck? Press <kbd>H</kbd> and the piece that fits glows yellow</li>
+            </ul>
+          </article>
+          <article class="card mode reveal">
+            <div class="icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M10 38 L30 18" stroke="#8b5e3c" stroke-width="4" stroke-linecap="round"/><path d="M28 12 q10 -2 10 8 l-6 6 q-8 0 -10 -8z" fill="#e9a84a"/><circle cx="12" cy="14" r="2" fill="#c9a77c"/><circle cx="18" cy="8" r="1.5" fill="#c9a77c"/><circle cx="38" cy="36" r="2" fill="#c9a77c"/></svg>
+            </div>
+            <h3>Clean</h3>
+            <p>No timer, no goal but a clean surface. Brush away the dirt one stroke at a time, turning the object
+              to find every last speck.</p>
+            <ul class="ticks">
+              <li>The surface turns wet where you scrub, then slowly dries</li>
+              <li>A gentle counter shows how clean it is</li>
+              <li>Pure, unhurried relaxing</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="section-head reveal tiers-head">
+          <h3>Pick your pace</h3>
+          <p>Every object has three difficulty levels. Each one breaks into more pieces, and smaller, stranger ones.</p>
+        </div>
+        <div class="tiers">
+          <article class="tier reveal">
+            <span class="tier-badge">Apprentice</span>
+            <p>Pieces turn themselves toward a match and snap to the closest fit. Unlimited hints.</p>
+          </article>
+          <article class="tier reveal">
+            <span class="tier-badge">Artisan</span>
+            <p>Pieces no longer line up for you, so you'll need a careful hand. Three hints.</p>
+          </article>
+          <article class="tier reveal">
+            <span class="tier-badge">Master</span>
+            <p>No hints and no help. Turn, line up and mend every piece yourself.</p>
+          </article>
+        </div>
+
+        <div class="controls reveal" aria-label="Controls">
+          <span><kbd>Left drag</kbd> move a piece</span>
+          <span><kbd>Right drag</kbd> rotate</span>
+          <span><kbd>Q</kbd><kbd>E</kbd> roll</span>
+          <span><kbd>Scroll</kbd> bring closer or push away</span>
+          <span><kbd>H</kbd> hint</span>
+          <span>Adjustable depth of field</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRY IT -->
+    <section class="try" id="try">
+      <div class="wrap try-grid">
+        <div class="try-copy reveal">
+          <p class="eyebrow">Try it here</p>
+          <h2>Wipe away the years.</h2>
+          <p>Here's a tiny taste of Clean mode. Drag across the plate (or use your finger) to brush off the dust.
+            In the game you'll do the same on real 3D objects, turning them in your hands as you go.</p>
+          <p class="try-status" id="tryStatus" aria-live="polite">Still a little dusty…</p>
+          <button class="btn btn-ghost btn-small" id="tryReset" type="button">Start over</button>
+        </div>
+        <div class="plate-stage reveal">
+          <svg viewBox="0 0 400 400" class="plate" aria-hidden="true">
+            <defs>
+              <radialGradient id="plateG" cx=".45" cy=".4" r=".7">
+                <stop offset="0" stop-color="#fffaf0"/>
+                <stop offset="1" stop-color="#ead9bd"/>
+              </radialGradient>
+              <linearGradient id="gold2" x1="0" x2="1">
+                <stop offset="0" stop-color="#f7d58b"/><stop offset=".5" stop-color="#d9982f"/><stop offset="1" stop-color="#f3c66b"/>
+              </linearGradient>
+            </defs>
+            <circle cx="200" cy="200" r="185" fill="url(#plateG)"/>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#c7b08c" stroke-width="2"/>
+            <circle cx="200" cy="200" r="168" fill="none" stroke="#5f7f9a" stroke-width="6" stroke-dasharray="4 10"/>
+            <!-- blue willow-ish motif (original) -->
+            <g fill="none" stroke="#5f7f9a" stroke-width="4" stroke-linecap="round">
+              <path d="M120 240 q40 -60 80 -20 t80 -20"/>
+              <path d="M140 270 q30 -20 60 0 t60 0"/>
+              <path d="M200 150 q-10 -30 10 -50 q20 20 -10 50z" fill="#5f7f9a"/>
+              <path d="M250 165 q30 -20 45 5 q-25 15 -45 -5z" fill="#5f7f9a"/>
+              <circle cx="150" cy="170" r="14"/>
+            </g>
+            <g class="plate-seams" fill="none" stroke="url(#gold2)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+              <path pathLength="1" d="M60 150 L130 175 L170 140 L215 190 L280 170 L345 215"/>
+              <path pathLength="1" d="M215 190 L205 260 L240 330"/>
+            </g>
+          </svg>
+          <canvas id="dust" aria-label="Dusty plate. Drag to clean it." role="img"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Moments from the bench</h2>
+        </div>
+        <!-- Each tile opens the lightbox. Images: /images/NAME-sm.webp (760w) and /images/NAME.webp (1380w) -->
+        <div class="bento">
+          <button class="tile tile-hero reveal" type="button" data-full="/images/temple-vase.webp">
+            <img src="/images/temple-vase-sm.webp" srcset="/images/temple-vase-sm.webp 760w, /images/temple-vase.webp 1380w"
+              sizes="(max-width: 640px) 92vw, 560px" width="1380" height="722" loading="lazy"
+              alt="A shattered blue-and-gold vase on a wooden table, overlooking a lantern-lit temple path at dusk" />
+            <span class="tile-caption">Evening Temple</span>
+          </button>
+          <button class="tile reveal" type="button" data-full="/images/torii-vase.webp">
+            <img src="/images/torii-vase-sm.webp" srcset="/images/torii-vase-sm.webp 760w, /images/torii-vase.webp 1380w"
+              sizes="(max-width: 640px) 46vw, 280px" width="1380" height="722" loading="lazy"
+              alt="Pieces of a blue porcelain vase on a table beneath a corridor of red gates at sunset" />
+            <span class="tile-caption">Sunset gates</span>
+          </button>
+          <button class="tile reveal" type="button" data-full="/images/shards-autumn.webp">
+            <img src="/images/shards-autumn-sm.webp" srcset="/images/shards-autumn-sm.webp 760w, /images/shards-autumn.webp 1380w"
+              sizes="(max-width: 640px) 46vw, 280px" width="1380" height="722" loading="lazy"
+              alt="Bronze shards with gold-lit edges, one lifted mid-air, beside an autumn tree" />
+            <span class="tile-caption">Autumn hollow</span>
+          </button>
+          <button class="tile reveal" type="button" data-full="/images/shards-garden.webp">
+            <img src="/images/shards-garden-sm.webp" srcset="/images/shards-garden-sm.webp 760w, /images/shards-garden.webp 1380w"
+              sizes="(max-width: 640px) 46vw, 280px" width="1380" height="722" loading="lazy"
+              alt="Weathered bronze fragments with gold-lined edges scattered across an old wooden table" />
+            <span class="tile-caption">Every piece has a place</span>
+          </button>
+          <button class="tile reveal" type="button" data-full="/images/menu.webp">
+            <img src="/images/menu-sm.webp" srcset="/images/menu-sm.webp 760w, /images/menu.webp 1380w"
+              sizes="(max-width: 640px) 46vw, 280px" width="1380" height="722" loading="lazy"
+              alt="The level select screen: pick an object, choose Mend or Clean, and a difficulty from Apprentice to Master" />
+            <span class="tile-caption">Mend or clean, at your pace</span>
+          </button>
+        </div>
+
+        <div class="glow reveal">
+          <div class="glow-head">
+            <p class="eyebrow">From grime to glow</p>
+            <h3>Underneath the dust, a story waits.</h3>
+          </div>
+          <ol class="glow-steps">
+            <li>
+              <button class="tile" type="button" data-full="/images/clean-1.webp">
+                <img src="/images/clean-1-sm.webp" width="760" height="397" loading="lazy" alt="A small two-handled vase caked in dust and grime" />
+              </button>
+              <span class="step-label"><b>1</b> Years of dust</span>
+            </li>
+            <li>
+              <button class="tile" type="button" data-full="/images/clean-2.webp">
+                <img src="/images/clean-2-sm.webp" width="760" height="397" loading="lazy" alt="The vase partly scrubbed, a painted figure starting to show through" />
+              </button>
+              <span class="step-label"><b>2</b> A little patience</span>
+            </li>
+            <li>
+              <button class="tile" type="button" data-full="/images/clean-3.webp">
+                <img src="/images/clean-3-sm.webp" width="760" height="397" loading="lazy" alt="Close-up of the cleaned vase, its painted figures glowing in warm light" />
+              </button>
+              <span class="step-label"><b>3</b> The painting underneath</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+      <img id="lightboxImg" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+      <button class="lb-btn lb-close" type="button" data-lb="close" aria-label="Close">×</button>
+      <button class="lb-btn lb-prev" type="button" data-lb="prev" aria-label="Previous image">‹</button>
+      <button class="lb-btn lb-next" type="button" data-lb="next" aria-label="Next image">›</button>
+    </dialog>
+
+    <!-- ROADMAP -->
+    <section class="roadmap" id="roadmap">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">On the horizon</p>
+          <h2>Where the hours are heading</h2>
+          <p class="section-sub">The mending and cleaning are already built and playable. Here's what's planned next.</p>
+        </div>
+        <ul class="horizon">
+          <li class="reveal"><b>More to restore</b><span>Many more objects, and 10 to 15 levels to explore.</span></li>
+          <li class="reveal"><b>Step away from the bench</b><span>Put down what you're doing at any time and wander the grounds freely.</span></li>
+          <li class="reveal"><b>Oil painting</b><span>Set up a canvas and paint the view in front of you.</span></li>
+          <li class="reveal"><b>Paint your pieces</b><span>Add your own colour and patterns to the objects.</span></li>
+          <li class="reveal"><b>Boat rides</b><span>Drift slowly across the water and take it all in.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WISHLIST / NEWSLETTER -->
+    <section class="wishlist" id="wishlist">
+      <div class="wrap narrow reveal">
+        <h2>Come sit by the bench a while.</h2>
+        <p>Wishlist <strong>The Gentle Hours</strong> to hear when it's out, or leave your email for the occasional quiet update.</p>
+        <div class="cta-row center">
+          <!-- TODO: point these at your store pages -->
+          <a class="btn" href="#" data-todo="steam">Wishlist on Steam</a>
+          <a class="btn btn-ghost" href="#" data-todo="itch">Follow on itch.io</a>
+        </div>
+        <form class="signup" id="signup" novalidate>
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required />
+          <button class="btn" type="submit">Keep me posted</button>
+        </form>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year"></span> The Gentle Hours. Made with care.</p>
+      <nav aria-label="Social">
+        <!-- TODO: add your social links -->
+        <a href="#" data-todo="social">Bluesky</a>
+        <a href="#" data-todo="social">Instagram</a>
+        <a href="#" data-todo="social">Discord</a>
+        <a href="mailto:hello@example.com">Press &amp; contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>
